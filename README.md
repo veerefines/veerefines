@@ -3,8 +3,12 @@
 <img src="assets/hero.svg" width="100%" alt="Varun Ghorpade. Software engineer, M.S. CS at USC Viterbi. Open to Summer 2027 SWE internships. I keep critical systems up, then ship agentic AI on top. 3.5 years on banking platforms at KPMG, building PCs since Class 10. 3.5+ years at KPMG, 9.37 B.E. CGPA, 1 Indian patent, Top 10 ACM chapter in India." />
 
 <a href="https://linkedin.com/in/varunghorpade"><img src="https://img.shields.io/badge/LinkedIn-varunghorpade-111727?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=0B0F1A" alt="LinkedIn" /></a>
+<a href="https://veerefines.dev"><img src="https://img.shields.io/badge/Website-veerefines.dev-111727?style=for-the-badge&logo=googlechrome&logoColor=8B5CF6&labelColor=0B0F1A" alt="Website: veerefines.dev" /></a>
+<a href="https://x.com/VeeSpeaking"><img src="https://img.shields.io/badge/X-%40VeeSpeaking-111727?style=for-the-badge&logo=x&logoColor=F3F5FA&labelColor=0B0F1A" alt="X: @VeeSpeaking" /></a>
 <a href="mailto:vghorpad@usc.edu"><img src="https://img.shields.io/badge/Email-vghorpad%40usc.edu-111727?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0B0F1A" alt="Email" /></a>
 <img src="https://img.shields.io/badge/USC_Viterbi-M.S._CS_'28-111727?style=for-the-badge&logo=academia&logoColor=EC4899&labelColor=0B0F1A" alt="USC Viterbi M.S. CS 2028" />
+<a href="https://veerefines.dev/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111727?style=for-the-badge&logo=readthedocs&logoColor=FBBF24&labelColor=0B0F1A" alt="Resume (PDF)" /></a>
+<a href="https://calendly.com/varun-ghorpade23/30min"><img src="https://img.shields.io/badge/Book_a_call-30_min-111727?style=for-the-badge&logo=calendly&logoColor=34D399&labelColor=0B0F1A" alt="Book a 30-minute call" /></a>
 <img src="https://komarev.com/ghpvc/?username=veerefines&label=POST%20COUNT&color=8B5CF6&style=for-the-badge" alt="Profile views" />
 
 </div>
@@ -15,12 +19,12 @@ I've been building PCs since **Class 10**: picking parts, checking compatibility
 
 The **motherboard** is a B.E. in IT from the University of Mumbai (9.37 CGPA). On top of it sit **3.5+ years at KPMG**, from ETL intern to Consultant: Basel III platforms over 50TB+ of data and HA/DR deployments for 4 banks. In **Aug 2026** I upgraded the CPU to an **M.S. in Computer Science at USC Viterbi**, and the GPU now runs **agentic AI**: hackathon platforms, a campus agent network, and tools for real small businesses.
 
-This page is the rig. Side panel's off. 👇
+This page is the rig. Side panel's off. 👇 The interactive version, with a 3D GPU and a BIOS you can boot, lives at **[veerefines.dev](https://veerefines.dev)**.
 
 <br/>
 
 <div align="center">
-<img src="assets/specs.svg" width="100%" alt="The build, as a spec sheet. CPU: M.S. Computer Science, USC Viterbi, 2026 to 2028. RAM: 3.5+ years at KPMG, Intern to Consultant. GPU: Agentic AI, TraceLayer and TrojanConnect. NVMe: Indian Patent 202220149857, SkyCrewClub. Cooling: ACM Chairperson, 40-person team, Top 10 in India. NIC: USC ITS, 99.9% classroom uptime. Motherboard: B.E. Information Technology, University of Mumbai, CGPA 9.37. PSU: founder energy, The Whole Nine Yards and Covero Essentials." />
+<img src="assets/specs.svg" width="100%" alt="The build, as a spec sheet. CPU: M.S. Computer Science, USC Viterbi, 2026 to 2028. RAM: 3.5+ years at KPMG, Intern to Consultant. GPU: Agentic AI, TraceLayer and TrojanConnect. NVMe: Indian Patent 202220149857, SkyCrewClub. Cooling: ACM Chairperson, 40-person team, Top 10 in India. NIC: USC ITS, 99.9% classroom uptime. Motherboard: B.E. Information Technology, University of Mumbai, CGPA 9.37. PSU: founder energy, Covero Essentials, 1,500+ sold." />
 </div>
 
 <details>
@@ -46,7 +50,7 @@ This page is the rig. Side panel's off. 👇
 <summary>🎮 <b>GPU</b> · Agentic AI</summary>
 
 > LangGraph multi-agent workflows, XGBoost + GATv2 GNN ensembles, and LLM output checked by verifiers before anything ships.
-> Running right now: **TraceLayer** (AML investigation) and **TrojanConnect** (USC campus agent network).
+> Running right now: **TraceLayer** (AML investigation), **TrojanConnect** (USC campus agent network, Top 10 finalist at the AI@USC Hackathon), **TripHive** and **Hive on a Sprite** (trip-planning agents), and **Jelly**, the AI companion inside **Saani Atelier**.
 </details>
 
 <details>
@@ -65,8 +69,8 @@ This page is the rig. Side panel's off. 👇
 <details>
 <summary>🔌 <b>PSU</b> · Founder mode</summary>
 
-> **The Whole Nine Yards (TWNY)**, my fashion brand; I write its ops software myself.
-> **Covero Essentials**, a face-mask business I started during COVID-19.
+> **Covero Essentials**, a custom clothing and apparel brand I started during COVID-19 with customised face masks: **1,500+ masks and apparel sold all over India**.
+> Plus weekend builds for real small businesses: **TumbleDry** and **TWNY IMS**.
 </details>
 
 <details>
@@ -89,13 +93,16 @@ This page is the rig. Side panel's off. 👇
 <br/>
 
 <div align="center">
-<img src="assets/processes.svg" width="100%" alt="Running processes: TrojanConnect running, TraceLayer shipped, UpNAbove running, TumbleDry in production, TWNY IMS in production, SkyCrewClub patented" />
+<img src="assets/processes.svg" width="100%" alt="Running processes: TrojanConnect running, TraceLayer shipped, UpNAbove building, TumbleDry in production, TWNY IMS in production, SkyCrewClub patented, TripHive shipped, Hive on a Sprite shipped, Saani Atelier running" />
 </div>
 
 <div align="center">
 
 <a href="https://github.com/MallankG/TrojanHacks2026"><img src="assets/card-tracelayer.svg" width="49%" alt="TraceLayer: governed AML platform. 61.2 AUPRC, 96% precision@100, 41 RLS tables" /></a>
-<a href="https://github.com/MallankG/TrojanConnect"><img src="assets/card-trojanconnect.svg" width="49%" alt="TrojanConnect: agent network for USC campus. 4.5s booking, 40/40 fields, 164 tests" /></a>
+<a href="https://github.com/MallankG/TrojanConnect"><img src="assets/card-trojanconnect.svg" width="49%" alt="TrojanConnect: agent network for USC campus, Top 10 finalist at the AI@USC Hackathon. 4.5s booking, 40/40 fields, 164 tests" /></a>
+<a href="https://github.com/veerefines/triphive"><img src="assets/card-triphive.svg" width="49%" alt="TripHive: group trip planner with Hive, an AI assistant. 91 unit tests, 6-character join code, the group votes before changes" /></a>
+<a href="https://github.com/veerefines/hive-sprite"><img src="assets/card-hive-sprite.svg" width="49%" alt="Hive on a Sprite: Fly.io Hacksgiving 2026 trip agent. $0 run cost, 2-5 AI calls per plan, 0 invented places" /></a>
+<a href="https://github.com/veerefines/saani-atelier"><img src="assets/card-saani.svg" width="49%" alt="Saani Atelier: private web app with Jelly, an AI companion. 165 commits, 2 LLMs, offline-ready PWA" /></a>
 <img src="assets/card-upnabove.svg" width="49%" alt="UpNAbove: AI job-hunt copilot" />
 <img src="assets/card-tumbledry.svg" width="49%" alt="TumbleDry: WhatsApp bot for laundry shops" />
 <a href="https://github.com/veerefines/SkyCrewClub"><img src="assets/card-skycrew.svg" width="49%" alt="SkyCrewClub: patented Web3 learning platform" /></a>
@@ -103,14 +110,33 @@ This page is the rig. Side panel's off. 👇
 <a href="https://github.com/varad615/Fabrink"><img src="assets/card-fabrink.svg" width="49%" alt="FabrInk: print-on-demand apparel" /></a>
 <a href="https://github.com/veerefines/AmbiLights"><img src="assets/card-ambilights.svg" width="49%" alt="AmbiLights: ambient RGB lighting synced to the screen" /></a>
 
-<sub>Each expansion card links to its repo · UpNAbove, TumbleDry and TWNY are private business code</sub>
+<sub>Each expansion card links to its repo · UpNAbove, TumbleDry and TWNY are private business code</sub><br/>
+<sub>Live demos: <a href="https://tracelayer-five.vercel.app/">TraceLayer</a> · <a href="https://trojanconnect.vercel.app/">TrojanConnect</a> · <a href="https://triphive.app.space/">TripHive</a> · <a href="https://hive-b6t5u.sprites.app">Hive on a Sprite</a> · <a href="https://saani.space">Saani Atelier</a> (invite-only)</sub>
 
 </div>
 
 <br/>
 
+### 🎬 On record
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/veerefines/triphive"><img src="https://raw.githubusercontent.com/veerefines/triphive/main/brag-output/brag.jpg" width="100%" alt="TripHive 60-second demo video" /></a>
+<b>▶ TripHive: the 60-second demo</b><br/>
+<sub>Group trip planning in one live itinerary, with Hive catching what humans miss. Voiceover cut.</sub>
+</td>
+<td width="50%" valign="top">
+<b>📝 <a href="https://www.linkedin.com/posts/varunghorpade_healthcareforall-communityservice-medicalcamp-ugcPost-7285572067259731968-0TbB/">12+ free healthcare camps</a></b><br/>
+<sub>Tech lead for Dhanwantari Medical Trust's community medical camps. On LinkedIn.</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
 <div align="center">
-<img src="assets/build-log.svg" width="100%" alt="Build log: Class 10 first PC build, 2019 B.E. IT, COVID-19 Covero Essentials, ACM chapter chair, 2022 SkyCrewClub patent, Jan 2023 KPMG ETL intern, Jun 2023 Data Engineer and graduated with 9.37, Mar 2025 SWE Infrastructure, Mar 2026 Consultant, Aug 2026 M.S. CS at USC Viterbi, now agentic AI" />
+<img src="assets/build-log.svg" width="100%" alt="Build log: Class 10 first PC build, 2019 B.E. IT, COVID-19 Covero Essentials apparel brand, ACM chapter chair, 2022 SkyCrewClub patent, Jan 2023 KPMG ETL intern, Jun 2023 Data Engineer and graduated with 9.37, Mar 2025 SWE Infrastructure, Mar 2026 Consultant, Aug 2026 M.S. CS at USC Viterbi, now agentic AI" />
 </div>
 
 <br/>
@@ -137,7 +163,7 @@ This page is the rig. Side panel's off. 👇
 <br/>
 
 <div align="center">
-<img src="assets/benchmarks.svg" width="100%" alt="Benchmarks: CGPA 9.37/10, 99.9% uptime, 100% data integrity, 96% precision@100, +40% batch speedup, +30% release speedup, +108% ACM growth. Awards: KPMG Super Employee 2026, Impact Award 2026, Kudos Award 2025, Indian patent, ACM Top 10 India" />
+<img src="assets/benchmarks.svg" width="100%" alt="Benchmarks: CGPA 9.37/10, 99.9% uptime, 100% data integrity, 96% precision@100, +40% batch speedup, +30% release speedup, +108% ACM growth. Awards: KPMG Super Employee 2026, Impact Award 2026, Kudos Award 2025, Indian patent, ACM Top 10 India, Top 10 finalist at the AI@USC Hackathon with TrojanConnect, TrojanHacks 2026 with TraceLayer" />
 </div>
 
 <br/>
@@ -168,15 +194,15 @@ This page is the rig. Side panel's off. 👇
 3 = Make it pretty
 
 [Overclocking]
-Hackathon Mode      = Enabled      ; TrojanHacks 2026 › TraceLayer
+Hackathon Mode      = Enabled      ; TrojanHacks 2026 › TraceLayer · AI@USC › TrojanConnect (Top 10) · Fly.io Hacksgiving › Hive
 Weekend Builds      = Enabled      ; TumbleDry, TWNY IMS, UpNAbove
 RGB                 = Synced       ; see AmbiLights
 
 [Side Quests]
-Fashion             = The Whole Nine Yards
-Pandemic Startup    = Covero Essentials
+Apparel Startup     = Covero Essentials       ; 1,500+ masks and apparel sold across India
 Community           = Dhanwantari Medical Trust · 12+ free health camps
-Trip Planning       = Built a website for it (Rishikesh 2026)
+Trip Planning       = Built a website for it  ; Rishikesh 2026
+Visual Novel        = Soulless                ; landing page
 
 [Hobby]
 PC Building         = since Class 10 · never stopped
@@ -188,4 +214,6 @@ PC Building         = since Class 10 · never stopped
 
 <div align="center">
 <a href="mailto:vghorpad@usc.edu"><img src="assets/power.svg" width="100%" alt="Press power to hire. Summer 2027 SWE internships: agents, backends, data platforms, fintech. vghorpad@usc.edu, linkedin.com/in/varunghorpade, Los Angeles, CA" /></a>
+
+<sub><a href="https://veerefines.dev">veerefines.dev</a> · <a href="https://calendly.com/varun-ghorpade23/30min">Book a call</a> · <a href="https://veerefines.dev/resume.pdf">Resume</a> · <a href="https://x.com/VeeSpeaking">@VeeSpeaking</a> · <a href="https://github.com/veerefines/Soulless-Website">Soulless</a> · <a href="https://github.com/veerefines/Rishikesh2026">Rishikesh 2026</a></sub>
 </div>
