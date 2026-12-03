@@ -19,6 +19,10 @@ I've been building PCs since **Class 10**: picking parts, checking compatibility
 
 The **motherboard** is a B.E. in IT from the University of Mumbai (9.37 CGPA). On top of it sit **3.5+ years at KPMG**, from ETL intern to Consultant: Basel III platforms over 50TB+ of data and HA/DR deployments for 4 banks. In **Aug 2026** I upgraded the CPU to an **M.S. in Computer Science at USC Viterbi**, and the GPU now runs **agentic AI**: hackathon platforms, a campus agent network, and tools for real small businesses.
 
+> **TL;DR** 👋 I'm Varun, a software engineer doing an M.S. in CS at USC.
+> I spent 3.5+ years at KPMG keeping banking platforms fast and always on, and now I build AI agents that do useful work.
+> I'm looking for **Summer 2027 software engineering internships**.
+
 This page is the rig. Side panel's off. 👇 The interactive version, with a 3D GPU and a BIOS you can boot, lives at **[veerefines.dev](https://veerefines.dev)**.
 
 <br/>
