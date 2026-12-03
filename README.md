@@ -119,6 +119,26 @@ This page is the rig. Side panel's off. 👇 The interactive version, with a 3D 
 
 </div>
 
+<details>
+<summary><b>📇 All projects as a plain list</b> <sub>(no images)</sub></summary>
+<br/>
+
+| Project | In one line |
+|---|---|
+| [TripHive](https://github.com/veerefines/triphive) | Friends plan one trip together; an AI assistant spots problems and the group votes on changes |
+| [Hive on a Sprite](https://github.com/veerefines/hive-sprite) | A personal AI trip planner that only suggests real places and runs for $0 |
+| [Saani Atelier](https://github.com/veerefines/saani-atelier) | A private gift website with Jelly, an AI companion, for a friend's move to Milano |
+| [TraceLayer](https://github.com/MallankG/TrojanHacks2026) | An anti-money-laundering investigation platform (TrojanHacks 2026) |
+| [TrojanConnect](https://github.com/MallankG/TrojanConnect) | A network of AI agents for USC campus life (Top 10 at AI@USC Hackathon) |
+| UpNAbove *(private)* | A job-hunt workspace that tailors honest resumes to each role |
+| TumbleDry *(private)* | A WhatsApp bot that runs a laundry shop's orders |
+| TWNY IMS *(private)* | Order and quality-control system for a fashion label |
+| [SkyCrewClub](https://github.com/veerefines/SkyCrewClub) | A patented Web3 learning platform with NFT certificates |
+| [AmbiLights](https://github.com/veerefines/AmbiLights) | Monitor backlighting that matches the colours on screen |
+| [Rishikesh 2026](https://github.com/veerefines/Rishikesh2026) | A one-page, phone-friendly group trip itinerary |
+
+</details>
+
 <br/>
 
 ### 🎬 On record
